@@ -1,0 +1,1072 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oceana Tree Services | Professional Line Clearance & Arboriculture NSW</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --color-dark-green: #1a4d2e;
+            --color-golden: #d4a95f;
+            --color-light-green: #8bb75f;
+            --color-sage: #a8b89f;
+            --color-white: #fafaf9;
+            --color-dark: #0f1419;
+            --color-grey: #6b7280;
+            --color-light-grey: #f3f4f6;
+            
+            --font-display: 'Playfair Display', serif;
+            --font-body: 'DM Sans', sans-serif;
+            
+            --spacing-xs: 0.5rem;
+            --spacing-sm: 1rem;
+            --spacing-md: 2rem;
+            --spacing-lg: 3rem;
+            --spacing-xl: 4rem;
+            
+            --transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-body);
+            color: var(--color-dark);
+            background-color: var(--color-white);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: rgba(250, 250, 249, 0.98);
+            backdrop-filter: blur(10px);
+            padding: var(--spacing-sm) var(--spacing-lg);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+            border-bottom: 1px solid rgba(212, 169, 95, 0.15);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        .logo {
+            font-family: var(--font-display);
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--color-dark-green);
+            letter-spacing: -1px;
+        }
+
+        .logo-accent {
+            color: var(--color-golden);
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: var(--spacing-lg);
+            align-items: center;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--color-dark);
+            font-size: 0.9rem;
+            font-weight: 500;
+            position: relative;
+            transition: var(--transition);
+            letter-spacing: 0.3px;
+        }
+
+        nav a::after {
+            content: '';
+            position: absolute;
+            bottom: -6px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: linear-gradient(90deg, var(--color-golden), var(--color-light-green));
+            transition: var(--transition);
+        }
+
+        nav a:hover {
+            color: var(--color-golden);
+        }
+
+        nav a:hover::after {
+            width: 100%;
+        }
+
+        .nav-cta {
+            background: linear-gradient(135deg, var(--color-dark-green), #2d6a47);
+            color: var(--color-white) !important;
+            padding: 0.7rem 1.8rem;
+            border-radius: 8px;
+            transition: var(--transition);
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .nav-cta::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: var(--color-golden);
+            transition: var(--transition);
+            z-index: -1;
+        }
+
+        .nav-cta:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(26, 77, 46, 0.3);
+        }
+
+        .nav-cta:hover::before {
+            left: 0;
+        }
+
+        /* Hero Section */
+        .hero {
+            margin-top: 60px;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            background: linear-gradient(135deg, #fafaf9 0%, #f3f8f0 100%);
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -30%;
+            right: -15%;
+            width: 800px;
+            height: 800px;
+            background: radial-gradient(circle, var(--color-golden) 0%, transparent 70%);
+            opacity: 0.05;
+            border-radius: 50%;
+            animation: floatSlow 25s ease-in-out infinite;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            bottom: -20%;
+            left: -10%;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, var(--color-light-green) 0%, transparent 70%);
+            opacity: 0.04;
+            border-radius: 50%;
+            animation: floatSlow 30s ease-in-out infinite reverse;
+        }
+
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0px) translateX(0px); }
+            50% { transform: translateY(-40px) translateX(30px); }
+        }
+
+        .hero-content {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: var(--spacing-xl);
+            width: 100%;
+            position: relative;
+            z-index: 2;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--spacing-xl);
+            align-items: center;
+        }
+
+        .hero-text h1 {
+            font-family: var(--font-display);
+            font-size: clamp(2.5rem, 6vw, 3.5rem);
+            font-weight: 700;
+            line-height: 1.15;
+            margin-bottom: var(--spacing-md);
+            color: var(--color-dark-green);
+            animation: slideInLeft 0.8s ease-out;
+            letter-spacing: -1px;
+        }
+
+        @keyframes slideInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .hero-text h1 .accent {
+            color: var(--color-golden);
+            display: inline-block;
+            position: relative;
+        }
+
+        .hero-text h1 .accent::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background: linear-gradient(90deg, var(--color-golden), transparent);
+            animation: expandWidth 1s ease-out 0.3s forwards;
+        }
+
+        @keyframes expandWidth {
+            from { width: 0; }
+            to { width: 100%; }
+        }
+
+        .hero-text p {
+            font-size: 1.1rem;
+            color: var(--color-grey);
+            margin-bottom: var(--spacing-md);
+            line-height: 1.8;
+            animation: fadeInUp 0.8s ease-out 0.2s both;
+            letter-spacing: 0.3px;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero-cta {
+            display: flex;
+            gap: var(--spacing-md);
+            margin-top: var(--spacing-lg);
+            animation: fadeInUp 0.8s ease-out 0.4s both;
+        }
+
+        .btn {
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 8px;
+            font-size: 0.95rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            text-decoration: none;
+            display: inline-block;
+            text-align: center;
+            letter-spacing: 0.5px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--color-dark-green), #2d6a47);
+            color: var(--color-white);
+        }
+
+        .btn-primary::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: var(--color-golden);
+            transition: var(--transition);
+            z-index: -1;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 30px rgba(26, 77, 46, 0.25);
+        }
+
+        .btn-primary:hover::before {
+            left: 0;
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--color-dark-green);
+            border: 2.5px solid var(--color-dark-green);
+            position: relative;
+            z-index: 1;
+        }
+
+        .btn-secondary::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: var(--color-dark-green);
+            transition: var(--transition);
+            z-index: -1;
+        }
+
+        .btn-secondary:hover {
+            color: var(--color-white);
+            transform: translateY(-4px);
+            box-shadow: 0 12px 30px rgba(26, 77, 46, 0.2);
+        }
+
+        .btn-secondary:hover::before {
+            left: 0;
+        }
+
+        .hero-image {
+            position: relative;
+            height: 550px;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 30px 60px rgba(26, 77, 46, 0.2);
+            animation: slideInRight 0.8s ease-out;
+            border: 1px solid rgba(212, 169, 95, 0.2);
+        }
+
+        @keyframes slideInRight {
+            from {
+                opacity: 0;
+                transform: translateX(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .hero-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .hero-image:hover img {
+            transform: scale(1.05);
+        }
+
+        /* Section Styles */
+        .section {
+            padding: var(--spacing-xl) var(--spacing-lg);
+            max-width: 1300px;
+            margin: 0 auto;
+        }
+
+        .section-heading {
+            text-align: center;
+            margin-bottom: var(--spacing-xl);
+            animation: fadeIn 0.8s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .section-heading h2 {
+            font-family: var(--font-display);
+            font-size: clamp(1.8rem, 4vw, 2.8rem);
+            color: var(--color-dark-green);
+            margin-bottom: var(--spacing-md);
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-heading h2::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 4px;
+            background: linear-gradient(90deg, var(--color-golden), var(--color-light-green));
+            border-radius: 2px;
+            animation: expandWidth 0.8s ease-out;
+        }
+
+        .section-heading p {
+            font-size: 1rem;
+            color: var(--color-grey);
+            max-width: 700px;
+            margin: 2rem auto 0;
+            letter-spacing: 0.3px;
+        }
+
+        /* Services Section */
+        .services {
+            background: linear-gradient(135deg, #fafaf9 0%, rgba(139, 183, 95, 0.03) 100%);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: var(--spacing-lg);
+            margin-top: var(--spacing-xl);
+        }
+
+        .service-card {
+            background: var(--color-white);
+            padding: var(--spacing-lg);
+            border-radius: 12px;
+            position: relative;
+            overflow: hidden;
+            transition: var(--transition);
+            border: 1px solid rgba(212, 169, 95, 0.15);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--color-golden), var(--color-light-green));
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: var(--transition);
+        }
+
+        .service-card:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 20px 40px rgba(26, 77, 46, 0.12);
+            border-color: rgba(212, 169, 95, 0.3);
+        }
+
+        .service-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .service-icon {
+            font-size: 2.8rem;
+            margin-bottom: var(--spacing-md);
+            display: inline-block;
+            background: linear-gradient(135deg, var(--color-golden), var(--color-light-green));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .service-card h3 {
+            font-family: var(--font-display);
+            font-size: 1.3rem;
+            color: var(--color-dark-green);
+            margin-bottom: var(--spacing-sm);
+            font-weight: 600;
+        }
+
+        .service-card p {
+            color: var(--color-grey);
+            line-height: 1.7;
+            font-size: 0.95rem;
+        }
+
+        /* Gallery Section */
+        .gallery {
+            background: var(--color-white);
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: var(--spacing-md);
+            margin-top: var(--spacing-xl);
+        }
+
+        .gallery-item {
+            position: relative;
+            height: 340px;
+            border-radius: 12px;
+            overflow: hidden;
+            cursor: pointer;
+            animation: fadeInUp 0.8s ease-out;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+            border: 1px solid rgba(212, 169, 95, 0.1);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .gallery-item::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(26, 77, 46, 0.7), rgba(212, 169, 95, 0.3));
+            opacity: 0;
+            transition: var(--transition);
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+
+        .gallery-item:hover::after {
+            opacity: 1;
+        }
+
+        /* About Section */
+        .about {
+            background: linear-gradient(135deg, #fafaf9 0%, rgba(168, 184, 159, 0.05) 100%);
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--spacing-xl);
+            align-items: center;
+        }
+
+        .about-text h2 {
+            font-family: var(--font-display);
+            font-size: clamp(2rem, 4vw, 2.5rem);
+            color: var(--color-dark-green);
+            margin-bottom: var(--spacing-md);
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+
+        .about-text p {
+            color: var(--color-grey);
+            margin-bottom: var(--spacing-md);
+            line-height: 1.8;
+            font-size: 0.95rem;
+        }
+
+        .about-list {
+            list-style: none;
+            margin: var(--spacing-lg) 0;
+        }
+
+        .about-list li {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-md);
+            margin-bottom: var(--spacing-md);
+            color: var(--color-dark);
+            font-size: 0.95rem;
+        }
+
+        .about-list li::before {
+            content: '✓';
+            color: var(--color-golden);
+            font-weight: 700;
+            font-size: 1.4rem;
+            flex-shrink: 0;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: var(--spacing-md);
+            margin-top: var(--spacing-lg);
+        }
+
+        .stat {
+            background: var(--color-white);
+            padding: var(--spacing-lg);
+            border-radius: 12px;
+            text-align: center;
+            border: 1px solid rgba(212, 169, 95, 0.15);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+            transition: var(--transition);
+        }
+
+        .stat:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 25px rgba(26, 77, 46, 0.1);
+        }
+
+        .stat-number {
+            font-family: var(--font-display);
+            font-size: 2.2rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, var(--color-golden), var(--color-light-green));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .stat-label {
+            color: var(--color-grey);
+            font-size: 0.85rem;
+            margin-top: var(--spacing-sm);
+            letter-spacing: 0.5px;
+            font-weight: 500;
+        }
+
+        /* Why Choose Us */
+        .why-choose {
+            background: linear-gradient(135deg, rgba(139, 183, 95, 0.03) 0%, #fafaf9 100%);
+        }
+
+        .why-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: var(--spacing-lg);
+            margin-top: var(--spacing-xl);
+        }
+
+        .why-item {
+            padding: var(--spacing-lg);
+            background: var(--color-white);
+            border-radius: 12px;
+            border-left: 4px solid var(--color-golden);
+            transition: var(--transition);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        .why-item:hover {
+            box-shadow: 0 12px 30px rgba(26, 77, 46, 0.1);
+            transform: translateY(-8px);
+            border-left-color: var(--color-light-green);
+        }
+
+        .why-item h3 {
+            font-family: var(--font-display);
+            color: var(--color-dark-green);
+            margin-bottom: var(--spacing-sm);
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+
+        .why-item p {
+            color: var(--color-grey);
+            font-size: 0.9rem;
+            line-height: 1.7;
+        }
+
+        /* Contact CTA */
+        .contact-cta {
+            padding: 4rem var(--spacing-lg);
+            background: linear-gradient(135deg, var(--color-dark-green) 0%, #2d6a47 50%, rgba(212, 169, 95, 0.15) 100%);
+            text-align: center;
+            color: var(--color-white);
+            max-width: 1300px;
+            margin: var(--spacing-xl) auto;
+            border-radius: 16px;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 20px 50px rgba(26, 77, 46, 0.2);
+        }
+
+        .contact-cta::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -10%;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, var(--color-golden) 0%, transparent 70%);
+            opacity: 0.1;
+            border-radius: 50%;
+        }
+
+        .contact-cta h2 {
+            font-family: var(--font-display);
+            font-size: clamp(1.8rem, 4vw, 2.5rem);
+            margin-bottom: var(--spacing-md);
+            position: relative;
+            z-index: 2;
+            letter-spacing: -0.5px;
+        }
+
+        .contact-cta p {
+            font-size: 1.05rem;
+            margin-bottom: var(--spacing-lg);
+            opacity: 0.95;
+            position: relative;
+            z-index: 2;
+            letter-spacing: 0.3px;
+        }
+
+        .contact-cta .btn {
+            background: var(--color-golden);
+            color: var(--color-dark-green);
+            font-size: 1rem;
+            padding: 1.1rem 2.8rem;
+            position: relative;
+            z-index: 2;
+        }
+
+        .contact-cta .btn:hover {
+            background: var(--color-white);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--color-dark);
+            color: var(--color-white);
+            padding: var(--spacing-xl) var(--spacing-lg);
+        }
+
+        .footer-content {
+            max-width: 1300px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: var(--spacing-lg);
+            margin-bottom: var(--spacing-lg);
+        }
+
+        .footer-section h3 {
+            color: var(--color-golden);
+            margin-bottom: var(--spacing-md);
+            font-size: 0.95rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+
+        .footer-section p, .footer-section a {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.9rem;
+            transition: var(--transition);
+            text-decoration: none;
+            display: block;
+            margin-bottom: var(--spacing-sm);
+            line-height: 1.7;
+        }
+
+        .footer-section a:hover {
+            color: var(--color-golden);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: var(--spacing-lg);
+            text-align: center;
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 0.85rem;
+            letter-spacing: 0.3px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            nav ul {
+                display: none;
+            }
+
+            .hero-content {
+                grid-template-columns: 1fr;
+                padding: var(--spacing-lg) var(--spacing-md);
+            }
+
+            .hero-image {
+                height: 320px;
+            }
+
+            .about-content {
+                grid-template-columns: 1fr;
+            }
+
+            .stats {
+                grid-template-columns: 1fr;
+            }
+
+            .section {
+                padding: var(--spacing-lg) var(--spacing-md);
+            }
+
+            .contact-cta {
+                margin: var(--spacing-lg) var(--spacing-md);
+                padding: 2.5rem var(--spacing-md);
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="nav">
+        <div class="logo">Oceana <span class="logo-accent">Tree</span></div>
+        <ul>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact" class="nav-cta">Request Quote</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Essential Energy Vegetation Management <span class="accent">Specialists</span></h1>
+                <p>Professional line clearance and arboriculture across NSW. Contracted with Asplundh Tree Experts, we deliver safe, controlled vegetation management around live electrical infrastructure with proven reliability and expertise.</p>
+                <div class="hero-cta">
+                    <button class="btn btn-primary" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">Request Service Quote</button>
+                    <button class="btn btn-secondary" onclick="document.getElementById('services').scrollIntoView({behavior: 'smooth'})">Learn More</button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=600&h=700&fit=crop" alt="Professional tree service specialist in harness">
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section services" id="services">
+        <div class="section-heading">
+            <h2>Our Services</h2>
+            <p>Comprehensive vegetation management for Essential Energy's powerline network across NSW</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">⚡</div>
+                <h3>Power Line Clearance</h3>
+                <p>Precision vegetation control around live electrical apparatus using elevated work platforms and ground-based methods. Maintains safety and network reliability across service areas.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">✂️</div>
+                <h3>Vegetation Management</h3>
+                <p>Systematic pruning and removal on a 12–18 month rotation cycle. Strategic vegetation control ensures electrical infrastructure protection and community safety year-round.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">♻️</div>
+                <h3>Debris Management</h3>
+                <p>Mobile woodchipper operations for on-site mulching and waste processing. Clean site clearance with sustainable resource management and disposal solutions.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🚨</div>
+                <h3>Emergency Response</h3>
+                <p>24/7 rapid deployment for storm damage and hazardous vegetation threats. Immediate action to protect electrical networks and surrounding communities.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">📋</div>
+                <h3>Compliance & Safety</h3>
+                <p>Full regulatory adherence and safety audit readiness. Certified operations meeting all Essential Energy and electrical network requirements.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🌳</div>
+                <h3>Maintenance Cycles</h3>
+                <p>Strategic rotation schedule across all service areas. Proactive vegetation management preventing infrastructure hazards and maintaining long-term network health.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="about-content">
+            <div class="about-text">
+                <h2>Trusted Network Partner</h2>
+                <p>Oceana Tree Services operates as a specialised contractor with Asplundh Tree Experts, delivering vegetation management services across Essential Energy's powerline network throughout New South Wales.</p>
+                <p>Our operations focus on maintaining electrical infrastructure safety through controlled, disciplined vegetation management. Every project is executed with precision, respecting both the integrity of live electrical systems and the communities we serve.</p>
+                <ul class="about-list">
+                    <li>Certified arborists and elevated work platform specialists</li>
+                    <li>Essential Energy compliance and contract protocols</li>
+                    <li>Mobile woodchipper and specialist equipment fleet</li>
+                    <li>Proven safety record and regulatory compliance</li>
+                    <li>Systematic 12–18 month maintenance rotation</li>
+                    <li>24/7 emergency response capability</li>
+                </ul>
+                <div class="stats">
+                    <div class="stat">
+                        <div class="stat-number">18+</div>
+                        <div class="stat-label">Years Operating</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">500+</div>
+                        <div class="stat-label">Projects Completed</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">Safety Compliance</div>
+                    </div>
+                </div>
+            </div>
+            <div style="position: relative; height: 450px; border-radius: 16px; overflow: hidden; box-shadow: 0 30px 60px rgba(26, 77, 46, 0.15); border: 1px solid rgba(212, 169, 95, 0.2);">
+                <img src="https://images.unsplash.com/photo-1581092161562-40038282dd7d?w=600&h=700&fit=crop" alt="Oceana Tree Services team" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="section why-choose">
+        <div class="section-heading">
+            <h2>Why Choose Oceana</h2>
+            <p>Proven performance in electrical infrastructure vegetation management</p>
+        </div>
+        <div class="why-grid">
+            <div class="why-item">
+                <h3>Network Expertise</h3>
+                <p>Specialised knowledge of Essential Energy requirements and electrical network protection protocols. Consistent, predictable service delivery across all regions.</p>
+            </div>
+            <div class="why-item">
+                <h3>Safety Excellence</h3>
+                <p>Rigorous compliance frameworks and trained specialists ensure every operation meets electrical safety standards. Zero tolerance for infrastructure risk.</p>
+            </div>
+            <div class="why-item">
+                <h3>Equipment & Capability</h3>
+                <p>Modern elevated work platform fleet and mobile woodchipper operations. Precision equipment for vegetation control in sensitive electrical environments.</p>
+            </div>
+            <div class="why-item">
+                <h3>Reliability & Consistency</h3>
+                <p>Proven track record of on-schedule, within-scope delivery. Disciplined crews coordinate seamlessly across all service areas and maintenance cycles.</p>
+            </div>
+            <div class="why-item">
+                <h3>Emergency Response</h3>
+                <p>24/7 availability for storm response and infrastructure threats. Rapid deployment protecting electrical networks and community safety.</p>
+            </div>
+            <div class="why-item">
+                <h3>Compliance & Certification</h3>
+                <p>Full regulatory alignment with Essential Energy contracts. Certified operations with complete audit readiness and documentation.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="section gallery" id="gallery">
+        <div class="section-heading">
+            <h2>Project Gallery</h2>
+            <p>Real work protecting Essential Energy's powerline network across NSW</p>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1581092162562-40038282dd7d?w=500&h=500&fit=crop" alt="Elevated work platform line clearance">
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=500&h=500&fit=crop" alt="Arborist safety professional">
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1581092160562-40038282dd7d?w=500&h=500&fit=crop" alt="Vegetation management services">
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1581092162562-40038282dd7d?w=500&h=500&fit=crop" alt="Tree removal operation">
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=500&h=500&fit=crop" alt="Pruning specialist at work">
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1581092160562-40038282dd7d?w=500&h=500&fit=crop" alt="Debris processing and mulching">
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section class="contact-cta" id="contact">
+        <h2>Ready to Schedule Your Service?</h2>
+        <p>Contact our team to arrange vegetation management for your Essential Energy service area</p>
+        <a href="tel:+61261298316" class="btn btn-primary">Call Now: (02) 6129 8316</a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Oceana Tree Services</h3>
+                <p>Professional vegetation management and line clearance for Essential Energy's powerline network across New South Wales.</p>
+                <p style="margin-top: var(--spacing-lg); font-size: 0.8rem; opacity: 0.6;">Established 2006 | Contracted with Asplundh Tree Experts</p>
+            </div>
+            <div class="footer-section">
+                <h3>Service Areas</h3>
+                <p>Vegetation maintenance around Essential Energy's powerline network across NSW</p>
+                <p style="margin-top: var(--spacing-md);">Maintenance Cycle: 12–18 months per service area</p>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Details</h3>
+                <a href="tel:+61261298316">(02) 6129 8316</a>
+                <p style="margin-top: var(--spacing-md);">34 Van Stappen Rd<br>Wadalba NSW 2259</p>
+            </div>
+            <div class="footer-section">
+                <h3>Business Information</h3>
+                <p>ABN: 56 129 895 316</p>
+                <p>Hours: Monday–Friday 7:00 AM – 5:00 PM<br>Saturday 8:00 AM – 2:00 PM<br>Emergency: 24/7</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Oceana Tree Services Pty Ltd. All rights reserved. | ABN 56 129 895 316</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        // Enhanced scroll effect
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('nav');
+            if (window.scrollY > 50) {
+                nav.style.boxShadow = '0 8px 30px rgba(0, 0, 0, 0.12)';
+                nav.style.background = 'rgba(250, 250, 249, 0.995)';
+            } else {
+                nav.style.boxShadow = '0 4px 20px rgba(0, 0, 0, 0.08)';
+                nav.style.background = 'rgba(250, 250, 249, 0.98)';
+            }
+        });
+
+        // Stagger animations on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach((entry, index) => {
+                if (entry.isIntersecting) {
+                    setTimeout(() => {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }, index * 100);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.service-card, .why-item, .gallery-item').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'all 0.6s ease-out';
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>

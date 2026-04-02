@@ -1,0 +1,10 @@
+{
+  "name": "oceana-tree-services",
+  "version": "2.0.0",
+  "description": "Essential Energy vegetation management and line clearance specialist - Professional arboriculture services NSW",
+  "keywords": ["arborist", "tree-services", "vegetation-management", "line-clearance", "Essential-Energy", "NSW"],
+  "author": "Oceana Tree Services Pty Ltd",
+  "license": "UNLICENSED",
+  "private": true,
+  "homepage": "https://oceana-tree-services.vercel.app"
+}

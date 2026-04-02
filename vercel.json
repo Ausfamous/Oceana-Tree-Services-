@@ -1,0 +1,14 @@
+{
+  "name": "oceana-tree-services",
+  "version": 2,
+  "buildCommand": "echo 'Vercel deployment ready'",
+  "routes": [
+    {
+      "src": "/.*",
+      "dest": "/oceana-tree-services.html"
+    }
+  ],
+  "env": {
+    "NEXT_PUBLIC_SITE_NAME": "Oceana Tree Services"
+  }
+}
